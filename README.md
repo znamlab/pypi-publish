@@ -7,7 +7,7 @@ The reusable build workflow builds a source distribution and wheel from the rele
 3. Create a GitHub Actions environment named `pypi` in the package repository. On PyPI, register the package repository's owner and name, workflow filename `release.yml`, and environment `pypi`. For a first publication, add a pending publisher with the package name from your build metadata. [Existing project](https://docs.pypi.org/trusted-publishers/adding-a-publisher/) · [New project](https://docs.pypi.org/trusted-publishers/creating-a-project-through-oidc/)
 4. Include the workflow in the tagged commit and publish the GitHub release. Publishing a stable release or a prerelease starts the workflow. Set the Python package version in your project metadata or through your build backend's tag-based versioning. [GitHub release events](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#release)
 
-The build defaults to Python 3.12 and the caller's repository root. To override these defaults, add a `with` block under `jobs.build` in the release workflow.
+The build defaults to Python 3.14 and the caller's repository root. To override these defaults, add a `with` block under `jobs.build` in the release workflow.
 
 ```yaml
 with:
